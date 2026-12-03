@@ -263,6 +263,7 @@ Detrending & Analysis
 
 ### Projects
 - [Project Panoptes](https://projectpanoptes.org/) - A citizen science project that aims to make it easy for anyone to build a low cost, robotic telescope that can be used to detect transiting exoplanets.
+- [NOAA Space Weather and Solar MCP](https://github.com/theluckystrike/noaa-space-weather-solar-mcp) - Remote MCP server exposing live NOAA SWPC solar flare alerts, geomagnetic Kp indices, and solar wind data to AI clients. [typescript]
 
 ****
 
