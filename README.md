@@ -25,6 +25,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources for prof
 - [gully](http://gully.github.io/blog/) Michael Gully-Santiago
 - [Pythonic Perambulations](https://jakevdp.github.io/) Jacob T. VanderPlas
 - [SarahAskew](http://sarahaskew.net/) Sarah Kendrew
+- [I'm Nene](https://nene.im/) Fact-checked astronomy and space science explainers with embedded HTML5 interactive labs (COPPA-friendly, NASA/ESA sourced)
 - [Sky and Telescope](https://skyandtelescope.org/) Sky and Telescope
 
 ### Codes
