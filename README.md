@@ -56,6 +56,7 @@ Detrending & Analysis
 
 - [Banyan Sigma](https://github.com/jgagneastro/banyan_sigma) - A Bayesian classifier to identify members of the 27 nearest young associations within 150 pc of the Sun
 - [Barycorrpy](https://github.com/shbhuk/barycorrpy) - Calculate the barycentric velocity correction for a star with an accuracy well below 1 cm/s.
+- [epochmatch](https://github.com/RakTikoo/epochmatch) - Matches epochs and times across catalogues. [python]
 - [gaia on tap](https://github.com/andycasey/gaia-on-tap) - Python utilities and examples for accessing Gaia data using the Table Access Protocol (TAP)
 - [gaia tools](https://github.com/jobovy/gaia_tools) - Tools for working with the ESAGaia data and related data sets
 - [gala](https://github.com/adrn/gala) - Galactic and gravitational dynamics in Python
