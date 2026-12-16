@@ -43,6 +43,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources for prof
 - [Emcee](http://dan.iel.fm/emcee/current/) - Seriously kick-ass MCMC.
 - [ExoData](https://github.com/ryanvarley/ExoData) - [Open Exoplanet Catalogue](https://github.com/OpenExoplanetCatalogue) interface and exploratory analysis tool.
 - [fast-histogram](https://github.com/astrofrog/fast-histogram) - Fast 1D and 2D histogram functions in Python
+- [fitspeek](https://github.com/RakTikoo/fitspeek) - Quick look inside FITS files, turning a folder of images into contact-sheet thumbnails with an index. [python]
 - `IDL` [NASA'S IDL Astronomy User's Library](http://idlastro.gsfc.nasa.gov/) - large libary with plenty of very useful code for astronomers
 - [The LSST Stack](https://confluence.lsstcorp.org/display/LSWUG/Using+the+LSST+Stack) Conda-installable codes for working with LSST simulation data and some existing data.
 Detrending & Analysis
