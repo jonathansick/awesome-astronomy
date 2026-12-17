@@ -46,6 +46,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources for prof
 - `IDL` [NASA'S IDL Astronomy User's Library](http://idlastro.gsfc.nasa.gov/) - large libary with plenty of very useful code for astronomers
 - [The LSST Stack](https://confluence.lsstcorp.org/display/LSWUG/Using+the+LSST+Stack) Conda-installable codes for working with LSST simulation data and some existing data.
 Detrending & Analysis
+- [Second-Shadow](https://github.com/nazeeh111/Second-Shadow) - Plan stellar occultation campaigns and check whether a null result excludes a family of asteroid moons.
 - [sncosmo](https://github.com/sncosmo/sncosmo) - Python library for supernova cosmology
 - [Pandas Profiling](https://github.com/pandas-profiling/pandas-profiling) - Create HTML profiling reports from pandas DataFrame objects.
 - [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) - Python Data Science Handbook: full text in Jupyter Notebooks
