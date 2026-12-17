@@ -246,6 +246,7 @@ Detrending & Analysis
 - [Research-based Science Education for Undergraduates](http://rbseu.uaa.alaska.edu/index.html) - Curated datasets on 7 projects designed for undergraduates.
 - [SDSS SQL query](http://skyserver.sdss.org/dr12/en/proj/advanced/hr/sql.aspx) - Sloan Digital Sky Survey.
 - [SDSS for Teachers](http://cas.sdss.org/dr5/en/proj/teachers/) - Includes basic projects and advanced projects
+- [Star trails night 2026-08-13](https://huggingface.co/datasets/startrailstacker/star-trails-night-2026-08-13) - 407 raw Sony ARW frames (15 s, ISO 5000) of one Perseid-maximum night from a fixed tripod, with per-frame metadata and checksums. CC BY 4.0.
 - [Supernova Cosmology Project](http://supernova.lbl.gov/union/) The Union2.1 SN Ia compilation of 883 SNe from 19 datasets.
 
 ### Future Datasets
