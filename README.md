@@ -39,6 +39,7 @@ An [awesome list](https://github.com/sindresorhus/awesome) of resources for prof
 - [Astropy](http://astropy.org) - Core package for Astronomy in Python.
 - [Astropy tutorials](https://github.com/astropy/astropy-tutorials) - Tutorials for the Astropy Project
 - [AstroML](http://www.astroml.org) - Companion textbook *Statistics, Data Mining, and Machine Learning in Astronomy*.
+- [AuroraOval Solar Cycle 25 Clear-Sky Dataset](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset) - Monthly NOAA SWPC Kp and ERA5 cloud-cover clear-sky aurora dataset across 8 Arctic hubs (Jan 2024 to Nov 2026, CC BY 4.0 CSV, also on Kaggle).
 - [celerite](https://github.com/dfm/celerite) - Scalable 1D Gaussian Processes in C++, Python, and Julia
 - [Emcee](http://dan.iel.fm/emcee/current/) - Seriously kick-ass MCMC.
 - [ExoData](https://github.com/ryanvarley/ExoData) - [Open Exoplanet Catalogue](https://github.com/OpenExoplanetCatalogue) interface and exploratory analysis tool.
