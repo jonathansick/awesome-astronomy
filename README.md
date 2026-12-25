@@ -101,6 +101,7 @@ Detrending & Analysis
  - [NOAO Source Catalog](https://github.com/dnidever/noaosourcecatalog) - Source catalog of all NOAO imaging data
  - [sep](https://github.com/kbarbary/sep) - Python and C library for source extraction and photometry
  - [sewpy](https://github.com/megalut/sewpy) - Source Extractor Wrapper for Python
+ - [Apertura](https://h1ckstead.github.io/apertura/) - Desktop app for stellar photometry and camera characterization, with support for AAVSO reporting.
 
 #### Visualization
 
