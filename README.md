@@ -263,6 +263,7 @@ Detrending & Analysis
 
 ### Projects
 - [Project Panoptes](https://projectpanoptes.org/) - A citizen science project that aims to make it easy for anyone to build a low cost, robotic telescope that can be used to detect transiting exoplanets.
+- [KUNCES // LAB](https://kunceslab.pages.dev/) - Free interactive physics laboratories in the browser, including a Kerr black hole ray tracer and a high-resolution spectrometer for stellar and exoplanet spectra.
 
 ****
 
